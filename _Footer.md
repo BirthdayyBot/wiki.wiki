@@ -1,0 +1,1 @@
+Birthdayy - Your favourite discord birthday bot - [Add Birthdayy](https://birthdayy.xzy/invite) - [Support Discord](https://birthdayy.xyz/discord)
